@@ -1,0 +1,5 @@
+# SQL Injection Scanner — Python dependencies
+# No external runtime dependencies.
+# Install dev/test tools only:
+
+pytest>=7.0
